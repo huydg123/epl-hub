@@ -1,0 +1,11 @@
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Domain\bin\Debug\net8.0\Domain.deps.json
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Domain\bin\Debug\net8.0\Domain.dll
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Domain\bin\Debug\net8.0\Domain.pdb
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Domain\obj\Debug\net8.0\Domain.dll
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Domain\obj\Debug\net8.0\refint\Domain.dll
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Domain\obj\Debug\net8.0\Domain.pdb
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Domain\obj\Debug\net8.0\ref\Domain.dll

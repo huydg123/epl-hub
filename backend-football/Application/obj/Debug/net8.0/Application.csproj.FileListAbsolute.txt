@@ -1,0 +1,11 @@
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Application\bin\Debug\net8.0\Application.deps.json
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Application\bin\Debug\net8.0\Application.dll
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Application\bin\Debug\net8.0\Application.pdb
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Application\obj\Debug\net8.0\Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Application\obj\Debug\net8.0\Application.AssemblyInfoInputs.cache
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Application\obj\Debug\net8.0\Application.AssemblyInfo.cs
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Application\obj\Debug\net8.0\Application.csproj.CoreCompileInputs.cache
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Application\obj\Debug\net8.0\Application.dll
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Application\obj\Debug\net8.0\refint\Application.dll
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Application\obj\Debug\net8.0\Application.pdb
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\Application\obj\Debug\net8.0\ref\Application.dll

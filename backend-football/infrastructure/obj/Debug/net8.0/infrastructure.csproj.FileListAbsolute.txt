@@ -1,0 +1,11 @@
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\infrastructure\bin\Debug\net8.0\infrastructure.deps.json
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\infrastructure\bin\Debug\net8.0\infrastructure.dll
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\infrastructure\bin\Debug\net8.0\infrastructure.pdb
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\infrastructure\obj\Debug\net8.0\infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\infrastructure\obj\Debug\net8.0\infrastructure.AssemblyInfoInputs.cache
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\infrastructure\obj\Debug\net8.0\infrastructure.AssemblyInfo.cs
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\infrastructure\obj\Debug\net8.0\infrastructure.csproj.CoreCompileInputs.cache
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\infrastructure\obj\Debug\net8.0\infrastructure.dll
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\infrastructure\obj\Debug\net8.0\refint\infrastructure.dll
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\infrastructure\obj\Debug\net8.0\infrastructure.pdb
+D:\giahuy\project\Football_Stats-main\Football_Stats-main\backend-football\infrastructure\obj\Debug\net8.0\ref\infrastructure.dll

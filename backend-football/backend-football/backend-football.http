@@ -1,0 +1,6 @@
+@backend_football_HostAddress = http://localhost:5112
+
+GET {{backend_football_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
